@@ -1,0 +1,130 @@
+.stat-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-normal);
+}
+
+.stat-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Icon */
+.stat-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.stat-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Color Variants */
+.stat-card-primary .stat-card-icon {
+  background: var(--primary-100);
+  color: var(--primary-600);
+}
+
+.stat-card-success .stat-card-icon {
+  background: #d1fae5;
+  color: var(--success-600);
+}
+
+.stat-card-warning .stat-card-icon {
+  background: #fef3c7;
+  color: var(--warning-600);
+}
+
+.stat-card-danger .stat-card-icon {
+  background: #fee2e2;
+  color: var(--danger-600);
+}
+
+.stat-card-info .stat-card-icon {
+  background: #dbeafe;
+  color: var(--info-600);
+}
+
+/* Content */
+.stat-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.stat-card-title {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.stat-card-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+}
+
+.stat-card-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* Trend */
+.stat-card-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+}
+
+.stat-card-trend svg {
+  width: 14px;
+  height: 14px;
+}
+
+.trend-up {
+  background: #d1fae5;
+  color: var(--success-600);
+}
+
+.trend-down {
+  background: #fee2e2;
+  color: var(--danger-600);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .stat-card {
+    padding: 1rem;
+  }
+
+  .stat-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .stat-card-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .stat-card-value {
+    font-size: 1.5rem;
+  }
+}
